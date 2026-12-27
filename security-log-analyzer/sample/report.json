@@ -1,0 +1,45 @@
+{
+  "events_reviewed": 1000,
+  "alert_count": 3,
+  "parameters": {
+    "minutes": 5,
+    "threshold": 5,
+    "spray_users": 4
+  },
+  "alerts": [
+    {
+      "rule": "repeated_failures",
+      "severity": "medium",
+      "timestamp": "2026-01-01T00:09:20+00:00",
+      "source_ip": "198.51.100.10",
+      "accounts": [
+        "alex"
+      ],
+      "count": 5
+    },
+    {
+      "rule": "success_after_failures",
+      "severity": "high",
+      "timestamp": "2026-01-01T00:10:10+00:00",
+      "source_ip": "198.51.100.10",
+      "accounts": [
+        "alex"
+      ],
+      "count": 6
+    },
+    {
+      "rule": "password_spray_pattern",
+      "severity": "high",
+      "timestamp": "2026-01-01T00:17:40+00:00",
+      "source_ip": "198.51.100.20",
+      "accounts": [
+        "user0",
+        "user1",
+        "user2",
+        "user3",
+        "user4"
+      ],
+      "count": 5
+    }
+  ]
+}

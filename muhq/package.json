@@ -1,0 +1,18 @@
+{
+  "name": "muhq",
+  "version": "2.3.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node server.mjs --personal",
+    "dev": "node --watch server.mjs --personal",
+    "test": "node --test",
+    "build": "node --check server.mjs && node --check public/app.js && node --check public/planner.js && node --check public/focus.js && node --check public/routine.js && node --check public/progress.js && node --check public/quick-add.js && node --check public/study.js && node --check calendar-feed.mjs && node --check public/commitments.js && node --check public/holidays.js",
+    "db:local:setup": "node server.mjs --init",
+    "preview": "node scripts/build-preview.mjs",
+    "start:account": "node server.mjs"
+  }
+}
